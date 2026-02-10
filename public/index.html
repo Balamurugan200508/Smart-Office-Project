@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Office POC</title>
+    <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen">
+        <div class="login-box">
+            <h2>Staff Login</h2>
+            <input type="text" id="staff-id-input" placeholder="Enter Staff ID">
+            <input type="password" id="password-input" placeholder="Password">
+            <button onclick="handleLogin()">Login</button>
+        </div>
+    </div>
+
+    <div id="editor-container" style="display:none;">
+        <header>
+            <h1>Smart Office Editor</h1>
+            <div class="toolbar">
+                <input type="text" id="doc-title" placeholder="Document Title">
+                
+                <select id="doc-category">
+                    <option value="General">Select Category</option>
+                    <option value="Internal Memo">Internal Memo</option>
+                    <option value="Official Report">Official Report</option>
+                    <option value="Meeting Minutes">Meeting Minutes</option>
+                </select>
+
+                <button id="voice-btn" class="secondary">🎤 Start Voice</button>
+                <button id="save-btn" class="primary">Save Document</button>
+            </div>
+        </header>
+
+        <div id="editor"></div>
+    </div>
+
+    <script src="https://cdn.quilljs.com/1.3.6/quill.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
